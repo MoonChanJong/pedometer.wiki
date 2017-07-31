@@ -10,7 +10,9 @@ Welcome to the pedometer wiki!
 # 소스관련 참고사이트
 <http://pulsebeat.tistory.com/44>
 <http://www.kmshack.kr/2010/10/가속센서를-이용한-단말-흔들림-체크/>
+
 <http://bitsoul.tistory.com/112>
+
 <https://m.blog.naver.com/PostView.nhn?blogId=kittoboy&logNo=110139041398&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F>
 
 
