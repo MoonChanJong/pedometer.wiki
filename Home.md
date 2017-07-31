@@ -18,5 +18,5 @@ Welcome to the pedometer wiki!
 
 * * *
 
-# 훈점보만보 외부폰트 사용.
+# 훈점보맘보 외부폰트 사용
 <http://software.naver.com/software/summary.nhn?softwareId=MFS_113504>
