@@ -17,4 +17,5 @@ Welcome to the pedometer wiki!
 <https://m.blog.naver.com/PostView.nhn?blogId=kittoboy&logNo=110139041398&proxyReferer=https%3A%2F%2Fwww.google.co.kr%2F>
 
 
-
+# 훈점보만보 외부폰트 사용.
+<http://software.naver.com/software/summary.nhn?softwareId=MFS_113504>
